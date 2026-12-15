@@ -19,7 +19,8 @@ How the text is built:
 * Revised once before this rewrite: "Get up." replaced
   "Rise and shine.", because the clock that watched the
   video knows better than to quote it back.
-* Gate is 140 characters, ending with a period.
+* Gate is 140 characters, ending with a period; at 87
+  it fits one lock-screen glance, which is where it lands.
 """
 import hashlib
 import json
